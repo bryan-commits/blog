@@ -1,0 +1,14 @@
+.menu{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 18px;
+    margin-left: 14px;
+}
+.menu li a {
+    text-decoration: none;
+    background-color: brown;
+    display: inline-block;
+    padding: 6px 24px;
+    border-radius: 15px;
+}
